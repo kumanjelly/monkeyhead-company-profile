@@ -1,0 +1,36 @@
+:root{--coffee:#3b2417;--coffee-dark:#26150d;--accent:#c8873a;--cream:#f6efe6}
+body{font-family:'Poppins',sans-serif;color:#3a2e28;background:var(--cream)}
+h1,h2,h3,h4,.brand-font{font-family:'Playfair Display',serif}
+.navbar-coffee{background:var(--coffee-dark)}
+.navbar-coffee .nav-link{color:#e9dccd}
+.navbar-coffee .nav-link:hover,.navbar-coffee .nav-link.active{color:var(--accent)}
+.btn-accent{background:var(--accent);color:#fff;border:0}
+.btn-accent:hover{background:#a96d27;color:#fff}
+.hero{min-height:88vh;display:flex;align-items:center;color:#fff;
+ background:linear-gradient(rgba(30,17,10,.65),rgba(30,17,10,.8)),url('../images/hero.jpg') center/cover,#3b2417}
+.page-head{padding:70px 0;color:#fff;text-align:center;
+ background:linear-gradient(rgba(30,17,10,.75),rgba(30,17,10,.85)),url('../images/hero.jpg') center/cover,#3b2417}
+.section{padding:70px 0}
+.section-title{position:relative;margin-bottom:40px;text-align:center}
+.section-title:after{content:"";display:block;width:60px;height:3px;background:var(--accent);margin:12px auto 0}
+.card-item{border:0;border-radius:14px;overflow:hidden;box-shadow:0 6px 20px rgba(59,36,23,.12);transition:.25s;height:100%}
+.card-item:hover{transform:translateY(-5px)}
+.card-item img{height:210px;object-fit:cover;width:100%}
+.price{color:var(--accent);font-weight:600}
+.badge-cat{background:var(--coffee);color:#fff}
+.gallery-img{height:230px;object-fit:cover;width:100%;border-radius:12px}
+.footer-coffee{background:var(--coffee-dark);color:#cdbba8;padding:50px 0 20px}
+.footer-coffee a{color:#cdbba8;text-decoration:none}
+.footer-coffee a:hover{color:var(--accent)}
+/* admin */
+.admin-wrap{display:flex;min-height:100vh}
+.sidebar{width:250px;background:var(--coffee-dark);color:#e9dccd;flex-shrink:0}
+.sidebar a{display:block;padding:11px 22px;color:#d9c9b6;text-decoration:none}
+.sidebar a:hover,.sidebar a.active{background:var(--coffee);color:#fff;border-left:4px solid var(--accent)}
+.admin-main{flex:1;background:#f4efe9}
+.stat-card{border:0;border-radius:14px;color:#fff}
+@media(max-width:768px){.admin-wrap{flex-direction:column}.sidebar{width:100%}}
+.hero-full{height:calc(100vh - 74px);min-height:0;position:relative;overflow:hidden}
+.hero-info{position:absolute;bottom:0;left:0;right:0;padding:16px 0;
+ background:rgba(30,17,10,.75);color:#f1e6d8}
+body.home-page{overflow:hidden}
